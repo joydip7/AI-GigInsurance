@@ -94,27 +94,27 @@ $$
 ## 🖥️ Application Screenshots
 
 ### 🏠 Home Page
-![Home Page](./HomePage.png)
+![Home Page](HomePage.png)
 
 ---
 
 ### 🔐 User Login
-![Login](./UserLogin.png)
+![Login](UserLogin.png)
 
 ---
 
 ### 📊 Dashboard View 1
-![Dashboard 1](./Dashboard1.png)
+![Dashboard 1](Dashboard1.png)
 
 ---
 
 ### 📊 Dashboard View 2
-![Dashboard 2](./Dashboard2.png)
+![Dashboard 2](Dashboard2.png)
 
 ---
 
 ### 💳 Plan Selection
-![Plan](./Plan.png)
+![Plan](Plan.png)
 
 ---
 
